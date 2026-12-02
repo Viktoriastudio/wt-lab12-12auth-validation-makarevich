@@ -19,7 +19,11 @@ if (connectionString.Contains("render.com"))
 
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseNpgsql(connectionString));
-    
+
+builder.Services.AddRazorPages();
+builder.Services.AddSession();
+builder.Services.AddAuthorization();
+
 
 var app = builder.Build();
 
