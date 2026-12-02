@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("wt-lab12-12auth-validation-makarevich")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d156b0219f6884cc7d98b2533d2b44712eeb38e8")]
 [assembly: System.Reflection.AssemblyProductAttribute("wt-lab12-12auth-validation-makarevich")]
 [assembly: System.Reflection.AssemblyTitleAttribute("wt-lab12-12auth-validation-makarevich")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
